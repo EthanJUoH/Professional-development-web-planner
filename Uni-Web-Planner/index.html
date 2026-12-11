@@ -14,6 +14,35 @@
       <span>7am – 7pm</span>
     </h1>
 
+    <div class="status-bars">
+      <div class="status-bar" data-status="todo">
+        <div class="status-header">
+          <span class="status-dot todo-dot"></span>
+          <span class="status-title">To Do</span>
+          <span class="status-count" id="todoCount">0</span>
+        </div>
+        <div class="status-items" id="todoItems"></div>
+      </div>
+
+      <div class="status-bar" data-status="progress">
+        <div class="status-header">
+          <span class="status-dot progress-dot"></span>
+          <span class="status-title">In Progress</span>
+          <span class="status-count" id="progressCount">0</span>
+        </div>
+        <div class="status-items" id="progressItems"></div>
+      </div>
+
+      <div class="status-bar" data-status="completed">
+        <div class="status-header">
+          <span class="status-dot completed-dot"></span>
+          <span class="status-title">Completed</span>
+          <span class="status-count" id="completedCount">0</span>
+        </div>
+        <div class="status-items" id="completedItems"></div>
+      </div>
+    </div>
+
     <div class="dashboard">
       <!-- CHECKLIST PANEL (drop target + source) -->
       <div class="checklist-panel">
